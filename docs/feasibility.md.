@@ -1,0 +1,54 @@
+
+# WRAP HOUSE SIMULATOR
+## PC GAME PORT - Feasibility Study
+
+### Target Device
+- Device: itel SUPER 26 Ultra
+- Android: 15
+- RAM: 8 GB
+- Storage: 128 GB
+- SoC: Unisoc T7300
+- GPU: ARM Mali-G57 MP2
+- Architecture: ARM64
+
+### Target Game
+- Name: Wrap House Simulator
+- Original Platform: Windows PC
+- Engine: Unreal Engine
+- Graphics API: DirectX 12
+
+### Porting Routes
+
+#### Route A: Native Android
+- Requires compatible game source code.
+- Requires game assets and modification rights.
+- Requires Android-compatible engine build.
+- Requires ARM64 compilation.
+- Target output: Android APK.
+
+Status: UNVERIFIED
+
+#### Route B: Windows Compatibility
+- Investigate Winlator.
+- Investigate Box64.
+- Investigate Wine.
+- Investigate VKD3D-Proton.
+- Investigate Mali Vulkan drivers.
+
+Status: EXPERIMENTAL
+
+### Open Source Research
+- Unreal Engine Android documentation
+- Winlator
+- FristOneRR PanVK
+- VKD3D-Proton
+
+### Restrictions
+- No unauthorized game assets.
+- No DRM circumvention.
+- No redistribution of copyrighted game files.
+- No unsupported compatibility claims.
+
+### Current Decision
+Do not start game compilation until source availability,
+licensing and hardware compatibility are verified.
